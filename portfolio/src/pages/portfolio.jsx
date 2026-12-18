@@ -2,7 +2,7 @@ import PortfolioSection from "../components/PortfolioSection";
 
 function portfolio() {
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <PortfolioSection />
     </main>
   );

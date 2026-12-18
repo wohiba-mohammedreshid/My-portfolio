@@ -17,7 +17,7 @@ function Blog() {
   }, [category, search]);
 
   return (
-    <main className="py-16">
+    <main id="main-content" className="py-16" tabIndex={-1}>
       <div className="max-w-7xl mx-auto px-6">
         <div className="mb-12 space-y-3">
           <p className="text-blue-400 font-semibold">Blog</p>

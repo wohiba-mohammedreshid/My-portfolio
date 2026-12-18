@@ -1,12 +1,14 @@
 import { useEffect, useState } from "react";
 import { MdDarkMode, MdLightMode } from "react-icons/md";
 
+type Theme = "dark" | "light";
+
 function ThemeToggle() {
-  const [theme, setTheme] = useState(() => {
+  const [theme, setTheme] = useState<Theme>(() => {
     if (typeof window === "undefined") {
       return "dark";
     }
-    return localStorage.getItem("portfolio-theme") || "dark";
+    return localStorage.getItem("portfolio-theme") === "light" ? "light" : "dark";
   });
 
   useEffect(() => {
@@ -21,8 +23,9 @@ function ThemeToggle() {
   return (
     <button
       onClick={toggleTheme}
-      className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-700 bg-slate-900/80 text-slate-100 transition hover:border-blue-400 hover:text-blue-300"
-      aria-label="Toggle theme"
+      className="nav-theme-toggle"
+      aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
+      aria-pressed={theme === "light"}
     >
       {theme === "dark" ? <MdLightMode className="h-6 w-6" /> : <MdDarkMode className="h-6 w-6" />}
     </button>

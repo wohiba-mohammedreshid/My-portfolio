@@ -2,7 +2,7 @@ import ResumeSection from "../components/ResumeSection";
 
 function Resume() {
   return (
-    <main>
+    <main id="main-content" tabIndex={-1}>
       <ResumeSection />
     </main>
   );
