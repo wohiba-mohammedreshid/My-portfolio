@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg: #0f172a;
+  --surface: #020617;
+  --card: rgba(15, 23, 42, 0.95);
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --border: #334155;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --card: rgba(255, 255, 255, 0.95);
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #cbd5e1;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Remap the dark palette utilities used across the pages for light mode. */
+[data-theme="light"] :is(.text-white, .text-slate-100, .text-slate-200, .text-slate-300) {
+  color: #0f172a;
+}
+
+/* Keep white labels on the filled blue and gradient action buttons. */
+[data-theme="light"] :is(.text-white, .text-slate-100, .text-slate-200, .text-slate-300):is(.bg-blue-500, .bg-gradient-to-r),
+[data-theme="light"] :is(.bg-blue-500, .bg-gradient-to-r) :is(.text-white, .text-slate-100, .text-slate-200, .text-slate-300) {
+  color: #ffffff;
+}
+
+[data-theme="light"] :is(.text-slate-400, .text-slate-500) {
+  color: #475569;
+}
+
+[data-theme="light"] :is(.text-blue-400, .text-blue-300) {
+  color: #1d4ed8;
+}
+
+[data-theme="light"] :is(.text-cyan-400, .text-cyan-300) {
+  color: #0e7490;
+}
+
+[data-theme="light"] .text-green-400 {
+  color: #15803d;
+}
+
+[data-theme="light"] .text-violet-400 {
+  color: #6d28d9;
+}
+
+[data-theme="light"] .text-amber-300 {
+  color: #92400e;
+}
+
+[data-theme="light"] :is(.bg-slate-950\/80, .bg-slate-950\/70, .bg-slate-900\/90, .bg-slate-900\/80, .bg-slate-900) {
+  background-color: #ffffff;
+}
+
+[data-theme="light"] .bg-white\/10 {
+  background-color: rgba(255, 255, 255, 0.82);
+}
+
+[data-theme="light"] :is(.border-slate-700, .border-white\/10, .border-white\/20, .border-white\/30) {
+  border-color: #cbd5e1;
+}
+
+[data-theme="light"] :is(.hover\:bg-slate-800:hover, .hover\:bg-slate-800\/80:hover) {
+  background-color: #e2e8f0;
+}
+
+body::-webkit-scrollbar {
+  width: 10px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.45);
+  border-radius: 9999px;
+}
