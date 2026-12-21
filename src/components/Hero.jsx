@@ -200,7 +200,16 @@ function Hero() {
                 whileTap={{ scale: 0.95 }}
               >
                 <a
-                  href="/resume"
+                  href="/Wohiba_Mohammedreshid_Mohammed_CV.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center rounded-xl border-2 border-transparent bg-white/10 backdrop-blur-md px-8 py-4 text-sm font-bold text-white hover:border-cyan-400 hover:bg-white/20 transition-all duration-300"
+                >
+                  View my CV
+                </a>
+                <a
+                  href="/Wohiba_Mohammedreshid_Mohammed_CV.pdf"
+                  download
                   className="inline-flex items-center justify-center rounded-xl border-2 border-transparent bg-white/10 backdrop-blur-md px-8 py-4 text-sm font-bold text-white hover:border-cyan-400 hover:bg-white/20 transition-all duration-300"
                 >
                   Download CV

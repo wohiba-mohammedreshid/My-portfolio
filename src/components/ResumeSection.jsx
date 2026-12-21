@@ -89,9 +89,12 @@ function ResumeSection() {
                   <p className="text-slate-400">Completed multiple online courses and self-directed study in web development and AI.</p>
                 </div>
               </div>
-              <div className="mt-8">
-                <a href="/resume" className="inline-flex items-center justify-center rounded-2xl bg-blue-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition hover:bg-blue-400">
-                  Download Resume
+              <div className="mt-8 flex flex-wrap gap-3">
+                <a href="/Wohiba_Mohammedreshid_Mohammed_CV.pdf" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center rounded-2xl border border-slate-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800">
+                  View my CV
+                </a>
+                <a href="/Wohiba_Mohammedreshid_Mohammed_CV.pdf" download className="inline-flex items-center justify-center rounded-2xl bg-blue-500 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition hover:bg-blue-400">
+                  Download CV
                 </a>
               </div>
             </div>

@@ -129,6 +129,14 @@ function Hero() {
             </MagneticButton>
             <a
               href="/Wohiba_Mohammedreshid_Mohammed_CV.pdf"
+              target="_blank"
+              rel="noreferrer"
+              className="hero-button hero-button--secondary"
+            >
+              View my CV
+            </a>
+            <a
+              href="/Wohiba_Mohammedreshid_Mohammed_CV.pdf"
               download
               className="hero-button hero-button--secondary"
             >
