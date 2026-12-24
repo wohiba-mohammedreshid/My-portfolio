@@ -18,6 +18,7 @@ const skills: Skill[] = [
   { name: "PostgreSQL", category: "Databases" },
   { name: "MySQL", category: "Databases" },
   { name: "MongoDB", category: "Databases" },
+  { name: "Firebase Firestore", category: "Databases" },
   { name: "Git", category: "Tools" },
   { name: "GitHub", category: "Tools" },
   { name: "VS Code", category: "Tools" },

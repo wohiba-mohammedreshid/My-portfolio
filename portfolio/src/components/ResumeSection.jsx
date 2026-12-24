@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 const skills = {
   frontend: ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS"],
   backend: ["Node.js", "Express.js"],
-  database: ["PostgreSQL", "MySQL", "MongoDB"],
+  database: ["PostgreSQL", "MySQL", "MongoDB", "Firebase Firestore"],
   tools: ["Git", "GitHub", "VS Code", "Postman"],
 };
 

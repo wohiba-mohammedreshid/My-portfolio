@@ -7,7 +7,7 @@ import {
   FiMapPin,
 } from "react-icons/fi";
 import ScrollReveal from "../components/ScrollReveal";
-import profileImage from "../assets/images/photo_2026-06-28_11-55-27.jpg";
+import profileImage from "../assets/images/Wohiba portfolio profile.jpg";
 
 const highlights = [
   {
